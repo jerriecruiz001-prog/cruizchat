@@ -1,0 +1,241 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-surface-50 text-ink-900 font-sans antialiased;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    min-height: 100dvh;
+  }
+
+  #root {
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  ::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-ink-300 rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-ink-500;
+  }
+}
+
+@layer components {
+  .focus-ring {
+    @apply focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2;
+  }
+
+  .chat-ambient {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    opacity: 0.72;
+    pointer-events: none;
+  }
+
+  .chat-ambient::before {
+    content: '';
+    position: absolute;
+    inset: -20%;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.08) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.08) 1px, transparent 1px);
+    background-size: 72px 72px;
+    animation: ambient-grid 24s linear infinite;
+  }
+
+  .chat-ambient::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(120deg, transparent 0%, rgba(255,255,255,0.12) 44%, transparent 58%),
+      linear-gradient(25deg, transparent 18%, rgba(37,211,102,0.16) 48%, transparent 72%);
+    animation: ambient-sweep 9s ease-in-out infinite alternate;
+  }
+
+  .ambient-orbit,
+  .ambient-dot,
+  .ambient-line {
+    position: absolute;
+    display: block;
+    border: 1px solid rgba(255,255,255,0.16);
+    background: rgba(255,255,255,0.06);
+    backdrop-filter: blur(2px);
+  }
+
+  .ambient-orbit {
+    width: 180px;
+    height: 82px;
+    border-radius: 24px;
+    animation: float-panel 12s ease-in-out infinite;
+  }
+
+  .ambient-orbit-one {
+    left: 6%;
+    top: 18%;
+  }
+
+  .ambient-orbit-two {
+    right: 8%;
+    top: 34%;
+    width: 220px;
+    animation-delay: -4s;
+  }
+
+  .ambient-orbit-three {
+    left: 44%;
+    bottom: 12%;
+    width: 150px;
+    animation-delay: -7s;
+  }
+
+  .ambient-dot {
+    width: 54px;
+    height: 34px;
+    border-radius: 16px 16px 16px 4px;
+    animation: float-bubble 7s ease-in-out infinite;
+  }
+
+  .ambient-dot::before,
+  .ambient-dot::after {
+    content: '';
+    position: absolute;
+    top: 15px;
+    width: 5px;
+    height: 5px;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.72);
+  }
+
+  .ambient-dot::before {
+    left: 18px;
+    box-shadow: 9px 0 0 rgba(255,255,255,0.62);
+  }
+
+  .ambient-dot::after {
+    left: 36px;
+  }
+
+  .ambient-dot-one {
+    left: 22%;
+    top: 10%;
+  }
+
+  .ambient-dot-two {
+    right: 18%;
+    bottom: 24%;
+    animation-delay: -2s;
+  }
+
+  .ambient-dot-three {
+    left: 12%;
+    bottom: 18%;
+    animation-delay: -5s;
+  }
+
+  .ambient-line {
+    width: 260px;
+    height: 1px;
+    border: 0;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.34), transparent);
+    animation: line-drift 8s linear infinite;
+  }
+
+  .ambient-line-one {
+    left: 18%;
+    top: 46%;
+  }
+
+  .ambient-line-two {
+    right: 14%;
+    top: 62%;
+    animation-delay: -3s;
+  }
+}
+
+@layer utilities {
+  .no-select {
+    user-select: none;
+    -webkit-user-select: none;
+  }
+
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
+
+@keyframes ambient-grid {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(72px, 72px, 0);
+  }
+}
+
+@keyframes ambient-sweep {
+  from {
+    transform: translateX(-8%) skewX(-8deg);
+    opacity: 0.62;
+  }
+  to {
+    transform: translateX(8%) skewX(-8deg);
+    opacity: 1;
+  }
+}
+
+@keyframes float-panel {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(-2deg);
+  }
+  50% {
+    transform: translate3d(18px, -22px, 0) rotate(2deg);
+  }
+}
+
+@keyframes float-bubble {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -18px, 0);
+  }
+}
+
+@keyframes line-drift {
+  from {
+    transform: translateX(-80px);
+    opacity: 0;
+  }
+  30%, 70% {
+    opacity: 1;
+  }
+  to {
+    transform: translateX(140px);
+    opacity: 0;
+  }
+}

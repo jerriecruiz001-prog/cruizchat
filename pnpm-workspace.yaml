@@ -1,0 +1,11 @@
+packages:
+  - server
+  - client
+onlyBuiltDependencies:
+  - esbuild
+ignoredBuiltDependencies:
+  - mongodb-memory-server
+allowBuilds:
+  esbuild: true
+  mongodb-memory-server: false
+confirmModulesPurge: false

@@ -1,0 +1,93 @@
+- main [ref=e41]:
+  - generic [ref=e42]:
+    - generic [ref=e43]:
+      - generic [ref=e44]:
+        - generic [ref=e45]:
+          - img [ref=e47]
+          - generic [ref=e49]:
+            - paragraph [ref=e50]: Pulse Chat
+            - paragraph [ref=e51]: Private messaging, instantly
+        - generic [ref=e52]: Active now
+      - generic [ref=e53]:
+        - complementary [ref=e54]:
+          - generic [ref=e55]:
+            - generic [ref=e56]:
+              - generic [ref=e57]:
+                - paragraph [ref=e58]: Chats
+                - paragraph [ref=e59]: 3 online now
+              - button [ref=e60] [cursor=pointer]:
+                - img [ref=e61]
+            - generic [ref=e63]: Search or start new chat
+          - generic [ref=e64]:
+            - generic [ref=e65]:
+              - generic [ref=e66]: M
+              - generic [ref=e68]:
+                - paragraph [ref=e69]: Maya
+                - paragraph [ref=e70]: Typing...
+            - generic [ref=e71]:
+              - generic [ref=e72]: "N"
+              - generic [ref=e74]:
+                - paragraph [ref=e75]: Noah
+                - paragraph [ref=e76]: Online
+            - generic [ref=e77]:
+              - generic [ref=e78]: L
+              - generic [ref=e80]:
+                - paragraph [ref=e81]: Lina
+                - paragraph [ref=e82]: Last seen 2m ago
+        - generic [ref=e83]:
+          - generic [ref=e84]:
+            - generic [ref=e85]: P
+            - generic [ref=e86]:
+              - paragraph [ref=e87]: Pulse Team Room
+              - paragraph [ref=e88]: Maya is typing...
+          - generic [ref=e89]:
+            - generic [ref=e90]:
+              - paragraph [ref=e91]: Maya
+              - paragraph [ref=e92]: Are we still meeting at 10?
+              - paragraph [ref=e93]: 09:24
+            - generic [ref=e94]:
+              - paragraph [ref=e95]: Alex
+              - paragraph [ref=e96]: Yes, I just shared the room link.
+              - paragraph [ref=e97]: 09:25
+            - generic [ref=e98]:
+              - paragraph [ref=e99]: Noah
+              - paragraph [ref=e100]: Perfect. I am joining now.
+              - paragraph [ref=e101]: 09:25
+          - generic [ref=e102]:
+            - generic [ref=e103]: Write a message...
+            - img [ref=e105]
+      - generic [ref=e107]:
+        - generic [ref=e108]:
+          - paragraph [ref=e109]: Private chats
+          - paragraph [ref=e110]: Always in sync
+        - generic [ref=e111]:
+          - paragraph [ref=e112]: Instant replies
+          - paragraph [ref=e113]: Always in sync
+        - generic [ref=e114]:
+          - paragraph [ref=e115]: Online presence
+          - paragraph [ref=e116]: Always in sync
+    - generic [ref=e118]:
+      - generic [ref=e119]:
+        - paragraph [ref=e120]: Welcome back
+        - heading "Sign in to continue chatting" [level=2] [ref=e121]
+        - paragraph [ref=e122]: Open your conversations and keep messages moving in real time.
+        - generic [ref=e124]:
+          - generic [ref=e125]:
+            - generic [ref=e126]: Email
+            - textbox "Email" [ref=e128]:
+              - /placeholder: you@example.com
+              - text: debugtest@example.com
+          - generic [ref=e129]:
+            - generic [ref=e130]: Password
+            - textbox "Password" [ref=e132]:
+              - /placeholder: ••••••••
+              - text: password123
+          - button "Sign in" [ref=e133] [cursor=pointer]
+          - paragraph [ref=e134]:
+            - text: No account?
+            - link "Create one" [ref=e135] [cursor=pointer]:
+              - /url: /register
+      - generic [ref=e136]:
+        - generic [ref=e137]: Secure
+        - generic [ref=e138]: Fast
+        - generic [ref=e139]: Live
