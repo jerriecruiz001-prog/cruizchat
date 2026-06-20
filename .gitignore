@@ -5,3 +5,5 @@ build
 .DS_Store
 npm-debug.log*
 .pnpm-store
+.playwright-mcp
+*.tsbuildinfo
